@@ -1,0 +1,226 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15" version="29.2.1" pages="2">
+  <diagram name="Страница-1" id="SLgqN9tF1a-J-ZfEkGw5">
+    <mxGraphModel dx="976" dy="671" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-15" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-16" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-29" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-30" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-1" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=0;" value="Администратор" vertex="1">
+          <mxGeometry height="42" width="102" x="117" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-20" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-21" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-22" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-23" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-28" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-2" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=0;" value="Читатель" vertex="1">
+          <mxGeometry height="42" width="102" x="219" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-31" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-32" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-33" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="8iHnn6RQ3gokQTohuPqW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-3" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=0;" value="Библиотекарь" vertex="1">
+          <mxGeometry height="42" width="102" x="117" y="1026" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;opacity=30;verticalAlign=top;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;Система управления сетью библиотек&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1098" width="684" x="396" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-18" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-19" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0437" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Просмотр аналитики" vertex="1">
+          <mxGeometry height="108" width="108" x="432" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Управления филиалами" vertex="1">
+          <mxGeometry height="123" width="123" x="747" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;отмена&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="432" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-36" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-37" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3549" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Бронирование книги&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="693" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Регистрация пользователя&lt;/p&gt;" vertex="1">
+          <mxGeometry height="138" width="138" x="918" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-26" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-27" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6549" y="-2" as="geometry">
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Просмотр истории бронирований&lt;/p&gt;" vertex="1">
+          <mxGeometry height="138" width="138" x="423" y="477" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Управление учетными \пзаписями&lt;/p&gt;&lt;br/&gt;&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;пользователей и библиотекарей&lt;/p&gt;" vertex="1">
+          <mxGeometry height="138" width="138" x="423" y="648" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Выдача/возврат книг&lt;/p&gt;" vertex="1">
+          <mxGeometry height="106" width="106" x="452" y="981" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Управление книгами\n (добавление/удаление)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="126" width="126" x="648" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;Просмотр и поиск книг&lt;/p&gt;" vertex="1">
+          <mxGeometry height="134" width="134" x="870" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-17" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.268;entryY=0.106;entryDx=0;entryDy=0;entryPerimeter=0;" target="8iHnn6RQ3gokQTohuPqW-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-24" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.017;entryY=0.625;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-25" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0347" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-34" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.082;entryY=0.776;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-35" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5512" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-38" edge="1" parent="1" source="8iHnn6RQ3gokQTohuPqW-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.072;entryY=0.775;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="8iHnn6RQ3gokQTohuPqW-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8iHnn6RQ3gokQTohuPqW-39" connectable="0" parent="8iHnn6RQ3gokQTohuPqW-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;lt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="HLlEaQBEnk-Qa7YkzFm7" name="Страница-2">
+    <mxGraphModel dx="976" dy="671" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-2" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="252" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-3" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-2" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="267" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-9" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-10" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;selectTicket&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.8025" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Idle" vertex="1">
+          <mxGeometry height="60" width="120" x="207" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-21" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-22" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;reset&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0736" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;TicketDispensed&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="36" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-13" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-14" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="cancel" vertex="1">
+          <mxGeometry relative="1" x="0.28" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-17" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-18" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;dispenseTicket&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.813" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;MoneyReceived&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="327" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-23" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-24" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;reset&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.6385" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;TransactionCanceled&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="327" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-11" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-12" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;insertMoney\n[сумма ≥&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;цена]&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.619" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-15" edge="1" parent="1" source="JUPljnDZ3br7HfPwlPVL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="JUPljnDZ3br7HfPwlPVL-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-16" connectable="0" parent="JUPljnDZ3br7HfPwlPVL-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; font-size: 12px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;cancel&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.096" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JUPljnDZ3br7HfPwlPVL-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;p style=&quot;margin: 0px; font-style: normal; font-variant-caps: normal; font-stretch: normal; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-variant-emoji: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot;&gt;WaitingForMoney&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="294" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
